@@ -13,7 +13,7 @@ warnings.filterwarnings("ignore")
 # ---------------------------
 # CONFIG
 # ---------------------------
-INPUT_CSV = "/home/haris/COGSCI/Soundbr/Data/Justin.CSV"
+INPUT_CSV = ""
 RR_COLUMN = "duration"         # column in CSV (ms)
 FS_INTERP = 4.0                # Hz for interpolated tachogram
 WELCH_NPERSEG = 256
@@ -582,7 +582,7 @@ def main():
         start_time = end_time
 
     out = pd.DataFrame(results)
-    out.to_csv("HRV_results_by_phase.csv", index=False)
+    out.to_csv(".csv", index=False)
     print("\n✅ HRV results saved to HRV_results_by_phase.csv")
     print(out)
 
